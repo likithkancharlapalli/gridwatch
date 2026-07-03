@@ -1,0 +1,15 @@
+# Binaries
+/gridwatch
+/simfleet
+*.exe
+
+# Test & profiling artifacts
+*.out
+*.prof
+*.test
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+.claude-flow/
